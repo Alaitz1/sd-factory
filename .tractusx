@@ -21,3 +21,9 @@
 product: "Self-Description Factory"
 leadingRepository: "https://github.com/eclipse-tractusx/sd-factory"
 repositories: []
+
+# The E2E test of this product (proposed field, see the draft TRG).
+e2eTests:
+  - name: "Self-Description Factory E2E test"
+    path: "tck/e2e"
+    workflow: ".github/workflows/e2e-test.yml"
